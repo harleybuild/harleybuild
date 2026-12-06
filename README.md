@@ -6,7 +6,7 @@
 
 **Backend & cloud engineer, now indie**
 
-*12 years in. Six of them running IaaS at a leading cloud vendor. Now I build things that run themselves.*
+*12 years in. Eight of them running IaaS at a leading cloud vendor. Now I build things that run themselves.*
 
 </div>
 
@@ -35,7 +35,7 @@ Solo indie developer. Two lines of work, one goal: software that keeps earning a
 
 ### Background
 
-Six years as tech lead of the IaaS platform team at a leading cloud vendor, working on fault self-healing, automated upgrades, and software scheduling. The scale my team ran: **600K+ physical machines, 5M+ VMs and containers, close to 1,000 internal services, 1,000+ private-cloud site upgrades** — without a major incident.
+Eight years as tech lead of the IaaS platform team at a leading cloud vendor, working on fault self-healing, automated upgrades, and software scheduling. The scale my team ran: **600K+ physical machines, 5M+ VMs and containers, close to 1,000 internal services, 1,000+ private-cloud site upgrades** — without a major incident.
 
 Before that: Go backend work at a major internet company, container deployment tooling at IBM. Twelve years in the industry, all of it close to production systems.
 
