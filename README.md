@@ -33,6 +33,8 @@ Solo indie developer. Two lines of work, one goal: software that keeps earning a
 - **Local Video Studio** — open-source tool that renders whiteboard-style explainer videos entirely on your own machine. No cloud render farm, no per-minute billing. The video itself costs zero tokens to produce. [harleybuild/local-video-studio](https://github.com/harleybuild/local-video-studio)
 - **老雷的AI白板** — my Chinese video series: whiteboard explainers on AI deployment, tools, and the pitfalls nobody warns you about. One long video a week, plus a written version on [my blog](https://harleybuild.github.io/portfolio/).
 
+I also help teams deploy and run AI models on their own Kubernetes clusters, and explore SaaS with them.
+
 ### Background
 
 Eight years as tech lead of the IaaS platform team at a leading cloud vendor, working on fault self-healing, automated upgrades, and software scheduling. The scale my team ran: **600K+ physical machines, 5M+ VMs and containers, close to 1,000 internal services, 1,000+ private-cloud site upgrades** — without a major incident.

@@ -33,6 +33,8 @@
 - **Local Video Studio** — 开源的本地视频生成工具，白板讲解风格的视频整条都在自己电脑上渲染。不用云渲染农场，不按分钟计费，一条视频零 token 成本。[harleybuild/local-video-studio](https://github.com/harleybuild/local-video-studio)
 - **老雷的AI白板** — 我的中文视频系列，白板讲 AI 部署、工具用法和那些没人提前告诉你的坑。一周一条长视频，文字版在[我的博客](https://harleybuild.github.io/portfolio/zh/)。
 
+另外也帮团队在自己的 Kubernetes 集群上部署和运行 AI 模型，一起探索 SaaS。
+
 ### 背景
 
 在头部云厂商做了八年 IaaS 平台技术负责人，做故障自愈、自动化升级和软件调度。团队负责的规模：**60 万+台物理机、500 万+虚拟机和容器、近 1000 个内部服务、1000 多次私有云站点升级**，没有出过重大事故。
